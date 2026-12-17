@@ -1,6 +1,10 @@
 from book import Book
 
-fluent = Book("Fluent Python", "Luciano Ramalho", 2)
-print(fluent.describe())
-fluent.borrow()
-print(fluent.describe())
+book = Book("Fluent Python", "Luciano Ramalho", 3)
+
+book.borrow()
+print(book.describe())
+
+book.borrow()
+print(book.describe())
+      
