@@ -1,10 +1,18 @@
 from book import Book
+from member import Member
 
-book = Book("Fluent Python", "Luciano Ramalho", 3)
+fluent = Book("Fluent Python", "Luciano Ramalho", 2)
 
-book.borrow()
-print(book.describe())
+print(fluent.describe())
 
-book.borrow()
-print(book.describe())
-      
+fluent.borrow()
+
+print(fluent.describe())
+
+asha = Member("Asha", 2)
+
+print(asha.name, "can borrow", asha.max_books, "books")
+
+boring = Book.from_line("Automate the Boring Stuff;Al Sweigart;1")
+
+print(boring.describe())
